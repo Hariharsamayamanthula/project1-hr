@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RK Paradise &amp; RK Family Restaurant — Machilipatnam | RK Group of Hotels</title>
+  <meta name="description" content="Official concept experience for RK Paradise (Restaurant & AC Residency, Opp. Bus Stand) and RK Family Restaurant (Opp. LIC, Kennedy Road) in Machilipatnam. Part of RK Group of Hotels." />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Grain Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="RK Group of Hotels Home">
+        <img src="assets/rk-logo.svg" alt="RK Group of Hotels Monogram" class="brand-logo-img" />
+        <span class="brand-text">
+          <strong>RK Paradise &amp; Family</strong>
+          <small>RK Group of Hotels · Machilipatnam</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#venues">Two Venues</a>
+        <a href="#story">Our Legacy</a>
+        <button type="button" class="nav-link-btn" data-open-menu-book>Menu Book</button>
+        <a href="#stay">AC Rooms</a>
+        <a href="#gallery">Ambience</a>
+        <a href="#visit">Visit &amp; Book</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-gold btn-sm" id="open-menu-header" data-open-menu-book type="button">
+          The Menu
+        </button>
+        <button class="btn btn-outline btn-sm" id="open-reserve-header" type="button">
+          Book Table
+        </button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu" aria-expanded="false" type="button">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="#venues" class="mobile-link">Our Two Venues</a>
+      <a href="#story" class="mobile-link">RK Group Legacy</a>
+      <button type="button" class="mobile-link mobile-menu-book-btn" data-open-menu-book>Open 3D Menu Book</button>
+      <a href="#stay" class="mobile-link">AC Rooms at RK Paradise</a>
+      <a href="#gallery" class="mobile-link">Ambience Preview</a>
+      <a href="#visit" class="mobile-link">Locations &amp; Booking</a>
+      <button class="btn btn-gold mobile-reserve-btn" id="open-reserve-mobile" type="button">
+        Book Table / Room
+      </button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- HERO SECTION WITH 3D WEBGL ATMOSPHERE & 3D PARALLAX CARD -->
+    <section class="hero" id="hero">
+      <canvas id="hero-webgl" aria-hidden="true"></canvas>
+      <div class="hero-backdrop">
+        <img src="assets/hero-dining.jpg" alt="Warm ambient dining interior representing RK Paradise and RK Family Restaurant" class="hero-bg-img" />
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-top-pills">
+            <p class="eyebrow">
+              <span class="dot"></span>
+              RK Group of Hotels · Machilipatnam
+            </p>
+            <a href="https://www.instagram.com/rkgroupofhotels_official/" target="_blank" rel="noopener" class="ig-pill" aria-label="Follow RK Group of Hotels on Instagram">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              @rkgroupofhotels_official
+            </a>
+          </div>
+
+          <h1 class="hero-title">
+            Two Iconic Kitchens, <em>One Machilipatnam Tradition</em>
+          </h1>
+          <p class="hero-subtitle">
+            Welcome to <strong>RK Paradise</strong> (Restaurant &amp; AC Residency, opposite Bus Stand) and <strong>RK Family Restaurant</strong> (opposite LIC, Kennedy Road)—serving signature dum biryanis, coastal Andhra specialties, North Indian curries, and warm family hospitality under <strong>RK Group of Hotels</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <button class="btn btn-gold" id="open-reserve-hero" type="button">
+              <span>Reserve Table or Room</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </button>
+            <button class="btn btn-outline" id="open-menu-hero" data-open-menu-book type="button">
+              Open 3D Menu Book
+            </button>
+            <a href="#venues" class="btn btn-ghost">
+              Explore Both Venues
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">4.3★</span>
+              <span class="metric-label">Food Delivery Rating</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">2 Venues</span>
+              <span class="metric-label">Bus Stand &amp; Kennedy Rd</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">Dine · Stay</span>
+              <span class="metric-label">Family Dining &amp; AC Rooms</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Interactive Floating Hero Card -->
+        <div class="hero-visual reveal-delay">
+          <div class="tilt-card hero-feature-card" data-tilt data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="card-badge-3d">Machilipatnam Crowd Favorite</div>
+            <div class="hero-card-img-wrap">
+              <img src="assets/dish-seafood.jpg" alt="Illustrative preview of signature Dum Biryani and coastal curry platter" />
+            </div>
+            <div class="hero-card-caption">
+              <div>
+                <span class="caption-tag">RK Paradise &amp; Family Signature</span>
+                <h3>Special Chicken Dum Biryani</h3>
+              </div>
+              <span class="caption-price">₹285</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#venues" class="scroll-cue" aria-label="Scroll to Our Two Venues">
+        <span>Explore Both Destinations</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <!-- TWO FLAGSHIP VENUES SHOWCASE -->
+    <section class="venues-section" id="venues">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow"><span class="dot"></span> Two Prime Machilipatnam Addresses</p>
+          <h2>Choose Your <em>RK Hospitality</em> Destination</h2>
+          <p class="section-desc">
+            Whether you are traveling past the Bus Stand needing a hearty meal and a restful AC room, or gathering with family along Kennedy Road—RK Group welcomes you home.
+          </p>
+        </div>
+
+        <div class="venues-grid">
+          <!-- Venue 1: RK Paradise -->
+          <article class="venue-card tilt-card reveal" data-tilt data-tilt-max="5">
+            <div class="tilt-glare"></div>
+            <div class="venue-media">
+              <img src="assets/hero-dining.jpg" alt="RK Paradise dining and residency preview" loading="lazy" />
+              <span class="venue-pill">Restaurant + AC Residency</span>
+            </div>
+            <div class="venue-body">
+              <div class="venue-head">
+                <div>
+                  <span class="venue-subtag">Flagship 01 · English Palem</span>
+                  <h3>RK Paradise</h3>
+                </div>
+                <span class="venue-badge-rating">★ 4.3 Food</span>
+              </div>
+              <p class="venue-desc">
+                Conveniently positioned right opposite the Machilipatnam Bus Stand—combining a popular multi-cuisine restaurant famous for Dum Biryanis and Supreme Family Packs with clean, comfortable AC double rooms.
+              </p>
+              <ul class="venue-meta-list">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>D.No. 17-363, Opp. Bus Stand, English Palem, Machilipatnam 521001</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>+91 8672 229938 · +91 91606 94343</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span>Dining: Lunch &amp; Dinner Daily · Rooms: 24-Hr Front Desk</span>
+                </li>
+              </ul>
+              <div class="venue-tags">
+                <span>Biryanis &amp; Family Packs</span>
+                <span>Teluguinti Pulaos</span>
+                <span>AC Rooms</span>
+              </div>
+              <div class="venue-actions">
+                <button type="button" class="btn btn-gold btn-sm" data-book-venue="RK Paradise — Opp. Bus Stand">
+                  Book Table Here
+                </button>
+                <a href="tel:+918672229938" class="btn btn-outline btn-sm">Call Desk</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Venue 2: RK Family Restaurant -->
+          <article class="venue-card tilt-card reveal-delay" data-tilt data-tilt-max="5">
+            <div class="tilt-glare"></div>
+            <div class="venue-media">
+              <img src="assets/dining-courtyard.jpg" alt="RK Family Restaurant dining ambience preview" loading="lazy" />
+              <span class="venue-pill pill-warm">Signature Family Dining</span>
+            </div>
+            <div class="venue-body">
+              <div class="venue-head">
+                <div>
+                  <span class="venue-subtag">Flagship 02 · Kennedy Road</span>
+                  <h3>RK Family Restaurant</h3>
+                </div>
+                <span class="venue-badge-rating">Dine-In · Delivery</span>
+              </div>
+              <p class="venue-desc">
+                A beloved Machilipatnam family dining spot opposite LIC on Kennedy Road—known for generous portions, aromatic Chicken &amp; Mutton Dum Biryanis, Paneer Majestic, coastal seafood fries, and fast takeaway service.
+              </p>
+              <ul class="venue-meta-list">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>D.No. 23-246/1, Opp. LIC, Kennedy Road, Robertson Pet, Machilipatnam 521001</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>+91 93900 66464</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span>Open Daily: 11:30 AM – 10:30 PM (Dine-In, Takeaway &amp; Swiggy)</span>
+                </li>
+              </ul>
+              <div class="venue-tags">
+                <span>Andhra &amp; Seafood</span>
+                <span>Paneer Majestic</span>
+                <span>Chinese &amp; Tandoor</span>
+              </div>
+              <div class="venue-actions">
+                <button type="button" class="btn btn-gold btn-sm" data-book-venue="RK Family Restaurant — Kennedy Road">
+                  Book Family Table
+                </button>
+                <a href="tel:+919390066464" class="btn btn-outline btn-sm">Call Desk</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY & RK GROUP LEGACY -->
+    <section class="story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <div class="tilt-card story-photo-frame" data-tilt data-tilt-max="8">
+            <div class="tilt-glare"></div>
+            <img src="assets/kitchen-craft.jpg" alt="Chef preparing authentic dishes representing RK Group culinary craft" loading="lazy" />
+            <div class="story-floating-quote">
+              <p>“Rooted in Machilipatnam—serving honest flavors, generous portions, and warm family comfort every single day.”</p>
+              <span>— RK Group of Hotels · Machilipatnam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-content reveal">
+          <p class="eyebrow"><span class="dot"></span> Our Heritage &amp; Group</p>
+          <h2>Part of the Trusted <em>RK Group</em> Family</h2>
+          <p class="lead">
+            Founded by <strong>Bandi Rama Krishna</strong> in Machilipatnam, <strong>RK Group</strong> has grown from a local culinary vision into one of the town’s most recognized names across hospitality, dining, sweets, and education.
+          </p>
+          <p>
+            From quick business lunches opposite the Bus Stand at <strong>RK Paradise</strong> to celebratory weekend dinners at <strong>RK Family Restaurant</strong> on Kennedy Road, every dish reflects authentic Telugu warmth blended with North Indian and Indo-Chinese favorites.
+          </p>
+
+          <div class="heritage-pillars">
+            <div class="pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h4>Authentic Andhra &amp; Multi-Cuisine</h4>
+                <p>Teluguinti Pulaos, Dum Biryanis, Royyala Vepudu, Paneer Majestic, Tandoor breads &amp; Chinese favorites.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h4>A Full Hospitality Ecosystem</h4>
+                <p>Sister brands include <strong>RK Mess</strong>, <strong>RK Good Times</strong>, <strong>RK Sweets &amp; Bakers</strong>, and <strong>RK Cloud Kitchen</strong>.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <h4>Built for Families &amp; Travelers</h4>
+                <p>Supreme Family Packs for gatherings, Swiggy delivery across town, and clean AC lodging right opposite the Bus Stand.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="story-links-row">
+            <a href="https://rkgroups.co" target="_blank" rel="noopener" class="inline-gold-link">Visit rkgroups.co ↗</a>
+            <span class="dot-sep">·</span>
+            <a href="https://www.instagram.com/rkgroupofhotels_official/" target="_blank" rel="noopener" class="inline-gold-link">Instagram @rkgroupofhotels_official ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3D MENU BOOK INVITATION SECTION -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="menu-book-teaser">
+          <div class="closed-book-stage reveal">
+            <button type="button" class="closed-book-3d tilt-card" id="open-menu-cover-btn" data-open-menu-book data-tilt data-tilt-max="12" aria-label="Open RK Group 3D Menu Book">
+              <div class="tilt-glare"></div>
+              <div class="book-cover-spine"></div>
+              <div class="book-cover-pages"></div>
+              <div class="book-cover-face">
+                <div class="cover-filigree-border">
+                  <span class="cover-top-tag">RK Group · Machilipatnam</span>
+                  <img src="assets/rk-logo.svg" alt="RK Group of Hotels Logo" class="cover-logo-img" />
+                  <h3>Signature Menu Book</h3>
+                  <p class="cover-sub">9 Sections · 110+ Preview Dishes</p>
+                  <span class="cover-cta-pill">Click or Drag Page to Flip →</span>
+                </div>
+              </div>
+            </button>
+          </div>
+
+          <div class="menu-teaser-info reveal">
+            <p class="eyebrow"><span class="dot"></span> Interactive 3D Flipbook Menu</p>
+            <h2>Turn Every Page of Our <em>Digital Menu Book</em></h2>
+            <p class="section-desc">
+              Experience how your official printed menu transforms into a tactile, drag-to-flip digital book—complete with instant dish search, Veg/Non-Veg filters, exact ₹ prices, and table request integration. <em>(Currently loaded with verified highlights &amp; sample pricing ready to replace with your final menu card.)</em>
+            </p>
+
+            <div class="chapter-shortcut-grid">
+              <button type="button" class="chapter-shortcut" data-open-menu-chapter="biryanis">
+                <span>01</span>
+                <strong>Biryanis &amp; Family Packs</strong>
+              </button>
+              <button type="button" class="chapter-shortcut" data-open-menu-chapter="starters">
+                <span>02</span>
+                <strong>Starters &amp; Tandoori</strong>
+              </button>
+              <button type="button" class="chapter-shortcut" data-open-menu-chapter="curries">
+                <span>03</span>
+                <strong>Andhra &amp; North Curries</strong>
+              </button>
+              <button type="button" class="chapter-shortcut" data-open-menu-chapter="breads">
+                <span>04</span>
+                <strong>Rotis, Naans &amp; Soups</strong>
+              </button>
+              <button type="button" class="chapter-shortcut" data-open-menu-chapter="chinese">
+                <span>05</span>
+                <strong>Fried Rice &amp; Noodles</strong>
+              </button>
+              <button type="button" class="chapter-shortcut" data-open-menu-chapter="desserts">
+                <span>06</span>
+                <strong>Beverages &amp; Desserts</strong>
+              </button>
+            </div>
+
+            <div class="teaser-actions">
+              <button type="button" class="btn btn-gold" data-open-menu-book>
+                Open 3D Menu Book
+              </button>
+              <button type="button" class="btn btn-outline" data-book-venue="RK Paradise — Opp. Bus Stand">
+                Reserve a Table
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RK PARADISE AC ROOMS & STAY SECTION -->
+    <section class="stay-section" id="stay">
+      <div class="container stay-grid">
+        <div class="stay-content reveal">
+          <p class="eyebrow"><span class="dot"></span> RK Paradise Residency · Opp. Bus Stand</p>
+          <h2>Clean, Comfortable <em>AC Rooms</em> Steps Away from Travel</h2>
+          <p class="lead">
+            For visitors, families, and business travelers arriving in Machilipatnam, RK Paradise offers well-maintained Standard Double AC rooms directly upstairs from the restaurant—no cab rides, no hassle.
+          </p>
+
+          <div class="stay-amenities">
+            <div class="amenity-chip">✦ Air-Conditioned Rooms (~206 sq. ft.)</div>
+            <div class="amenity-chip">✦ High-Speed Wi-Fi &amp; Smart TV</div>
+            <div class="amenity-chip">✦ 24-Hour Front Desk &amp; Security</div>
+            <div class="amenity-chip">✦ Elevator / Lift Access</div>
+            <div class="amenity-chip">✦ Power Backup &amp; CCTV</div>
+            <div class="amenity-chip">✦ Hot Water &amp; Room Service</div>
+          </div>
+
+          <div class="stay-policy-row">
+            <div>
+              <span>Check-In</span>
+              <strong>12:00 PM</strong>
+            </div>
+            <div class="policy-divider"></div>
+            <div>
+              <span>Check-Out</span>
+              <strong>11:00 AM</strong>
+            </div>
+            <div class="policy-divider"></div>
+            <div>
+              <span>Location</span>
+              <strong>Opp. Bus Stand</strong>
+            </div>
+          </div>
+
+          <div class="stay-actions">
+            <button type="button" class="btn btn-gold" data-book-venue="RK Paradise — AC Room Stay Enquiry">
+              Enquire for Room Stay
+            </button>
+            <a href="tel:+918672229938" class="btn btn-outline">Call Reception: 08672 229938</a>
+          </div>
+        </div>
+
+        <div class="stay-card-wrap reveal-delay">
+          <div class="stay-visual-card tilt-card" data-tilt data-tilt-max="7">
+            <div class="tilt-glare"></div>
+            <img src="assets/dining-courtyard.jpg" alt="Illustrative hospitality preview for RK Paradise Residency" loading="lazy" />
+            <div class="stay-visual-overlay">
+              <span class="space-tag">Direct Booking Advantage</span>
+              <h3>Standard Double AC Room</h3>
+              <p>Walk straight from the Machilipatnam Bus Stand into clean comfort, hot meals downstairs, and responsive 24-hour assistance. <em>(Replace with actual room photos upon launch.)</em></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AMBIENCE & CULINARY PREVIEW GALLERY (3D TILT + LIGHTBOX) -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header split reveal">
+          <div>
+            <p class="eyebrow"><span class="dot"></span> Visual Preview Concept</p>
+            <h2>Designed to Showcase <em>Your Real Spaces</em></h2>
+          </div>
+          <p class="section-desc">
+            Sample hospitality photography demonstrates how your interiors, family booths, tandoor plates, and rooms will shine online. Once live, these slots swap directly with official photos from RK Paradise &amp; RK Family Restaurant.
+          </p>
+        </div>
+
+        <div class="gallery-bento">
+          <figure class="gallery-card gallery-wide tilt-card" data-tilt data-tilt-max="6" data-gallery-index="0" tabindex="0">
+            <div class="tilt-glare"></div>
+            <img src="assets/hero-dining.jpg" alt="Sample dining hall interior preview" loading="lazy" />
+            <figcaption>
+              <span class="space-tag">Preview Slot · Main Dining Hall</span>
+              <h3>Warm Evening Ambience</h3>
+              <p>Showcase your lighting, booths, and family seating across both Machilipatnam locations.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-tall tilt-card" data-tilt data-tilt-max="7" data-gallery-index="1" tabindex="0">
+            <div class="tilt-glare"></div>
+            <img src="assets/kitchen-craft.jpg" alt="Sample culinary craft preview" loading="lazy" />
+            <figcaption>
+              <span class="space-tag">Preview Slot · Kitchen Standards</span>
+              <h3>Crafted Fresh Every Hour</h3>
+              <p>Highlight your chefs, hygiene standards, and live biryani dum preparation.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card tilt-card" data-tilt data-tilt-max="8" data-gallery-index="2" tabindex="0">
+            <div class="tilt-glare"></div>
+            <img src="assets/dish-seafood.jpg" alt="Sample biryani and coastal curry platter preview" loading="lazy" />
+            <figcaption>
+              <span class="space-tag">Preview Slot · Signature Plates</span>
+              <h3>Biryanis &amp; Coastal Curries</h3>
+              <p>High-contrast photography that turns scrolling guests into instant orders.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card tilt-card" data-tilt data-tilt-max="8" data-gallery-index="3" tabindex="0">
+            <div class="tilt-glare"></div>
+            <img src="assets/dish-dessert.jpg" alt="Sample dessert duo preview" loading="lazy" />
+            <figcaption>
+              <span class="space-tag">Preview Slot · Sweet Finishes</span>
+              <h3>Desserts &amp; Celebrations</h3>
+              <p>Feature Double Ka Meetha, Apricot Delight, and RK Sweets specials.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- INLINE TABLE / ROOM RESERVATION & CONTACT SECTION -->
+    <section class="reservation-section" id="visit">
+      <div class="container visit-grid">
+        <!-- Left: Locations, Contacts & Social -->
+        <div class="visit-info reveal">
+          <p class="eyebrow"><span class="dot"></span> Visit RK Group of Hotels</p>
+          <h2>Reserve Your <em>Table or Room</em></h2>
+          <p class="lead">
+            Choose either Machilipatnam branch below and get an instant reservation pass—plus one-tap WhatsApp confirmation ready for direct guest bookings.
+          </p>
+
+          <div class="info-cards-stack">
+            <div class="info-tile">
+              <span class="info-label">RK Paradise · Restaurant &amp; AC Residency</span>
+              <p><strong>D.No. 17-363, Opposite Bus Stand, English Palem</strong><br />Machilipatnam, Andhra Pradesh 521001<br /><small>📞 +91 8672 229938 · +91 91606 94343</small></p>
+            </div>
+            <div class="info-tile">
+              <span class="info-label">RK Family Restaurant · Kennedy Road</span>
+              <p><strong>D.No. 23-246/1, Opposite LIC, Kennedy Road</strong><br />Robertson Pet, Machilipatnam 521001<br /><small>📞 +91 93900 66464 · Daily till ~10:30 PM</small></p>
+            </div>
+            <div class="info-tile">
+              <span class="info-label">RK Group Office, Email &amp; Instagram</span>
+              <p><strong>+91 83676 22158</strong> / <strong>+91 90301 21585</strong><br />rkgroupofhotels@gmail.com · <a href="https://rkgroups.co" target="_blank" rel="noopener" class="inline-gold-link">rkgroups.co</a><br /><a href="https://www.instagram.com/rkgroupofhotels_official/" target="_blank" rel="noopener" class="inline-gold-link">@rkgroupofhotels_official on Instagram ↗</a></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Booking Form -->
+        <div class="booking-card-wrap reveal">
+          <form class="booking-form" id="inline-booking-form">
+            <div class="form-header">
+              <h3>Instant Booking Request</h3>
+              <span class="brass-seal">RK GROUP · MTM</span>
+            </div>
+
+            <div class="field">
+              <label for="book-venue">Select Branch / Request Type</label>
+              <select id="book-venue" name="venue">
+                <option value="RK Paradise — Opp. Bus Stand">RK Paradise — Dining (Opp. Bus Stand)</option>
+                <option value="RK Family Restaurant — Kennedy Road">RK Family Restaurant — Dining (Kennedy Road)</option>
+                <option value="RK Paradise — AC Room Stay Enquiry">RK Paradise — AC Room Stay Enquiry</option>
+              </select>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="book-name">Guest Name</label>
+                <input type="text" id="book-name" name="name" placeholder="e.g., Srinivas Rao" required />
+              </div>
+              <div class="field">
+                <label for="book-phone">Phone / WhatsApp</label>
+                <input type="tel" id="book-phone" name="phone" placeholder="+91 9XXXX XXXXX" required />
+              </div>
+            </div>
+
+            <div class="form-row-3">
+              <div class="field">
+                <label for="book-date">Date</label>
+                <input type="date" id="book-date" name="date" required />
+              </div>
+              <div class="field">
+                <label for="book-guests">Guests</label>
+                <div class="guest-stepper">
+                  <button type="button" class="step-btn" data-step="-1" aria-label="Decrease guests">−</button>
+                  <input type="number" id="book-guests" name="guests" value="4" min="1" max="30" readonly />
+                  <button type="button" class="step-btn" data-step="1" aria-label="Increase guests">+</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="book-seating">Preference</label>
+                <select id="book-seating" name="seating">
+                  <option value="Family Table">Family Table</option>
+                  <option value="AC Dining Hall">AC Dining Hall</option>
+                  <option value="Group / Celebration">Group / Celebration</option>
+                  <option value="Double AC Room">Double AC Room</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Preferred Time</label>
+              <div class="time-slots" id="inline-time-slots">
+                <button type="button" class="time-chip" data-time="12:30 PM">12:30 PM</button>
+                <button type="button" class="time-chip" data-time="2:00 PM">2:00 PM</button>
+                <button type="button" class="time-chip active" data-time="7:30 PM">7:30 PM</button>
+                <button type="button" class="time-chip" data-time="8:30 PM">8:30 PM</button>
+                <button type="button" class="time-chip" data-time="9:30 PM">9:30 PM</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="book-notes">Special Requests or Pre-Order Notes</label>
+              <textarea id="book-notes" name="notes" rows="2" placeholder="Family pack biryani pre-order, birthday table, early check-in request..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full">
+              Generate Instant Booking Pass
+            </button>
+          </form>
+
+          <!-- Confirmed 3D Pass State -->
+          <div class="reservation-pass tilt-card" id="reservation-pass" data-tilt data-tilt-max="10" hidden>
+            <div class="tilt-glare"></div>
+            <div class="pass-top">
+              <span class="pass-brand">RK GROUP · BOOKING PASS</span>
+              <span class="pass-code" id="pass-code">RKP-4821</span>
+            </div>
+            <h3 id="pass-guest-name">Request Confirmed</h3>
+            <p class="pass-sub" id="pass-summary"></p>
+            <div class="pass-details" id="pass-details"></div>
+            <div class="pass-actions">
+              <a href="#" id="pass-whatsapp-btn" target="_blank" rel="noopener" class="btn btn-gold btn-sm">
+                Send via WhatsApp ↗
+              </a>
+              <button class="btn btn-outline btn-sm" id="modify-booking-btn" type="button">Modify</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand footer-brand-row">
+        <img src="assets/rk-logo.svg" alt="RK Group of Hotels Logo" class="footer-logo-img" />
+        <div>
+          <h3>RK Paradise &amp; RK Family Restaurant</h3>
+          <p>RK Group of Hotels · Opposite Bus Stand (English Palem) &amp; Opposite LIC (Kennedy Road), Machilipatnam, AP 521001</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#venues">Two Venues</a>
+        <a href="#story">Our Legacy</a>
+        <button type="button" class="footer-link-btn" data-open-menu-book>Menu Book</button>
+        <a href="#stay">AC Rooms</a>
+        <a href="#visit">Book</a>
+        <a href="https://www.instagram.com/rkgroupofhotels_official/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://rkgroups.co" target="_blank" rel="noopener">rkgroups.co</a>
+      </div>
+      <div class="footer-copy">
+        <span>Concept Preview Website prepared for RK Group of Hotels, Machilipatnam.</span>
+        <span class="footer-disclaimer">Sample imagery &amp; placeholder prices are shown for demonstration and ready to be replaced with official photos, menu PDF, and contact numbers upon approval.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SEPARATE INTERACTIVE 3D MENU BOOK VIEW -->
+  <div class="menu-book-overlay" id="menu-book-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="RK Group Interactive Menu Book">
+    <div class="book-topbar">
+      <div class="book-topbar-left">
+        <button type="button" class="btn btn-outline btn-sm" id="close-menu-book">
+          ← Back to Website
+        </button>
+        <div class="book-brand-mini">
+          <img src="assets/rk-logo.svg" alt="RK Group" />
+          <span>RK Paradise &amp; Family · Menu Book</span>
+        </div>
+      </div>
+
+      <div class="book-search-box">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="11" cy="11" r="8" />
+          <path d="M21 21l-4.35-4.35" />
+        </svg>
+        <input type="search" id="book-search-input" placeholder="Find biryani, pulao, starter..." aria-label="Search inside menu book" />
+        <div class="book-search-results" id="book-search-results" hidden></div>
+      </div>
+
+      <div class="book-topbar-right">
+        <div class="book-diet-pills" role="group" aria-label="Highlight Dietary Preference">
+          <button type="button" class="book-diet-btn active" data-book-diet="all">All</button>
+          <button type="button" class="book-diet-btn" data-book-diet="veg"><span class="diet-dot veg"></span> Veg</button>
+          <button type="button" class="book-diet-btn" data-book-diet="non-veg"><span class="diet-dot non-veg"></span> Non-Veg</button>
+        </div>
+        <button type="button" class="btn btn-gold btn-sm" id="book-reserve-btn">Book Table</button>
+      </div>
+    </div>
+
+    <!-- Chapter Quick-Jump Tabs -->
+    <div class="book-chapters-bar" id="book-chapters-bar" role="tablist" aria-label="Menu Book Chapters"></div>
+
+    <!-- 3D Page-Flipping Book Stage -->
+    <div class="book-stage-wrap">
+      <div class="book-perspective">
+        <div class="book-volume" id="book-volume">
+          <div class="book-spine" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Page Controls -->
+    <div class="book-bottombar">
+      <button type="button" class="btn btn-outline btn-sm" id="book-prev-btn">← Prev</button>
+      <div class="book-page-status">
+        <span id="book-spread-label">Cover</span>
+        <span class="book-dot-sep">·</span>
+        <span id="book-section-label">RK Group Preview Menu</span>
+        <span class="book-drag-tip">Drag page left ↔ right with your cursor to flip</span>
+      </div>
+      <button type="button" class="btn btn-gold btn-sm" id="book-next-btn">Next →</button>
+    </div>
+  </div>
+
+  <!-- DISH DETAIL QUICK-VIEW MODAL (CLEAN, PHOTO-FREE EDITORIAL CARD) -->
+  <div class="modal-backdrop" id="dish-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-dish-title">
+    <div class="modal-card dish-modal-card dish-modal-clean">
+      <button class="modal-close" id="close-dish-modal" aria-label="Close dish details" type="button">&times;</button>
+      <div class="dish-modal-editorial">
+        <div class="dish-modal-top-badges">
+          <span class="diet-pill" id="modal-dish-diet"></span>
+          <span class="popular-pill" id="modal-dish-popular" hidden>★ Popular Favorite</span>
+        </div>
+        <div class="dish-modal-heading-row">
+          <h3 id="modal-dish-title"></h3>
+          <span class="modal-price-pill" id="modal-dish-price"></span>
+        </div>
+        <p class="modal-category-line" id="modal-dish-category"></p>
+        <p class="modal-desc" id="modal-dish-desc"></p>
+        <div class="modal-notes">
+          <strong>Available At</strong>
+          <p id="modal-dish-spices"></p>
+        </div>
+        <div class="dish-modal-actions">
+          <button class="btn btn-gold btn-sm" id="modal-reserve-btn" type="button">
+            Request This Dish for My Table
+          </button>
+          <button class="btn btn-outline btn-sm" id="modal-close-secondary" type="button">
+            Back to Menu Book
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Gallery Image Preview">
+    <div class="lightbox-content">
+      <button class="modal-close" id="close-lightbox" aria-label="Close gallery preview" type="button">&times;</button>
+      <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous image" type="button">&#8592;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <button class="lightbox-nav next" id="lightbox-next" aria-label="Next image" type="button">&#8594;</button>
+      <div class="lightbox-caption">
+        <h4 id="lightbox-title"></h4>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESERVATION QUICK MODAL -->
+  <div class="modal-backdrop" id="reserve-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title">
+    <div class="modal-card reserve-modal-card">
+      <button class="modal-close" id="close-reserve-modal" aria-label="Close reservation dialog" type="button">&times;</button>
+      <p class="eyebrow"><span class="dot"></span> RK Group of Hotels · Machilipatnam</p>
+      <h3 id="reserve-modal-title">Book Table or AC Room</h3>
+      <p class="modal-sub">Instant confirmation pass + ready WhatsApp message for your chosen branch.</p>
+      <form id="modal-booking-form" class="booking-form compact">
+        <div class="field">
+          <label for="m-venue">Select Branch / Request</label>
+          <select id="m-venue">
+            <option value="RK Paradise — Opp. Bus Stand">RK Paradise — Dining (Opp. Bus Stand)</option>
+            <option value="RK Family Restaurant — Kennedy Road">RK Family Restaurant — Dining (Kennedy Road)</option>
+            <option value="RK Paradise — AC Room Stay Enquiry">RK Paradise — AC Room Stay Enquiry</option>
+          </select>
+        </div>
+        <div class="form-row-2">
+          <div class="field">
+            <label for="m-name">Your Name</label>
+            <input type="text" id="m-name" required placeholder="Full name" />
+          </div>
+          <div class="field">
+            <label for="m-phone">Phone / WhatsApp</label>
+            <input type="tel" id="m-phone" required placeholder="+91 9XXXX XXXXX" />
+          </div>
+        </div>
+        <div class="form-row-3">
+          <div class="field">
+            <label for="m-date">Date</label>
+            <input type="date" id="m-date" required />
+          </div>
+          <div class="field">
+            <label for="m-time">Time</label>
+            <select id="m-time">
+              <option>12:30 PM</option>
+              <option>2:00 PM</option>
+              <option selected>7:30 PM</option>
+              <option>8:30 PM</option>
+              <option>9:30 PM</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="m-guests">Guests</label>
+            <select id="m-guests">
+              <option value="2">2 Guests</option>
+              <option value="4" selected>4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8">8 Guests</option>
+              <option value="12">12+ Group</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="m-seating">Preference</label>
+          <select id="m-seating">
+            <option value="Family Table">Family Table</option>
+            <option value="AC Dining Hall">AC Dining Hall</option>
+            <option value="Group / Celebration">Group / Celebration</option>
+            <option value="Double AC Room">Double AC Room</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="m-notes">Dish, Pre-Order or Stay Notes</label>
+          <input type="text" id="m-notes" placeholder="Optional dish request or occasion" />
+        </div>
+        <button type="submit" class="btn btn-gold btn-full">Generate Booking Pass</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Three.js (r128) for Interactive 3D Stage & Ambient WebGL -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="menu-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
